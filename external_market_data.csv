@@ -1,0 +1,7 @@
+city,avg_property_cost_usd,property_tax_annual_usd,cleaning_fee_per_booking,management_fee_percent,utility_monthly_usd,maintenance_annual_usd,license_fee_annual_usd,insurance_annual_usd,currency_code,exchange_rate_to_usd,avg_occupancy_rate,peak_season_months,data_source
+Buenos Aires,250000,2500,45,15,180,3000,500,1200,ARS,350.0,0.68,"Nov-Mar","Numbeo.com + local property sites"
+Cape Town,180000,1800,35,12,150,2500,300,1000,ZAR,18.5,0.72,"Dec-Feb","Property24.com + Airbnb host forums"
+Bangkok,150000,800,25,10,120,2000,200,800,THB,33.0,0.75,"Nov-Feb","DDProperty.com + Thai tourism board"
+Istanbul,120000,1500,30,12,100,1800,400,900,TRY,32.0,0.65,"Apr-Oct","Sahibinden.com + Booking.com data"
+Melbourne,450000,4500,40,15,200,3500,600,1500,AUD,1.5,0.70,"Dec-Feb","Domain.com.au + REA data"
+Austin,380000,7600,50,12,180,3000,800,1800,USD,1.0,0.73,"Mar-Oct","Zillow.com + STR regulations"
